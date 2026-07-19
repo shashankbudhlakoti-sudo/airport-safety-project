@@ -8,7 +8,6 @@
 [![OpenCV](https://img.shields.io/badge/OpenCV-4.7+-red.svg)](https://opencv.org)
 [![License](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
-**🏆 Andhra Pradesh Government Hackathon Project**
 
 *An advanced AI backend system combining computer vision, real-time analytics, and intelligent security monitoring*
 
