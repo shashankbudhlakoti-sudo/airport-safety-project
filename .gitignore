@@ -1,8 +1,7 @@
-﻿node_modules/
+node_modules/
 .env
 dist/
 build/
 *.log
 __pycache__/
 venv/
-.DS_Store
