@@ -1342,9 +1342,7 @@ websocat ws://localhost:8000/ws
 - **Documentation**: Update README and docstrings
 - **Performance**: Consider performance impact of changes
 
-### 🏆 **Contributors**
 
-- **Rudra Sah** - *Initial work* - [@rudra-sah00](https://github.com/rudra-sah00)
 
 ---
 
@@ -1354,36 +1352,6 @@ This project is licensed under the **MIT License** - see the [LICENSE](LICENSE) 
 
 ---
 
-## 🙏 Acknowledgments
-
-- **Andhra Pradesh Government** for the hackathon opportunity
-- **Ultralytics** for the excellent YOLO implementation
-- **Google** for the Gemini Vision API
-- **OpenCV** community for computer vision tools
-- **FastAPI** team for the amazing web framework
-
----
-
-## 📞 Support & Contact
-
-### 🆘 **Getting Help**
-
-- **Issues**: [GitHub Issues](https://github.com/rudra-sah00/A-AI-BACKEND/issues)
-- **Discussions**: [GitHub Discussions](https://github.com/rudra-sah00/A-AI-BACKEND/discussions)
-- **Email**: rudra.sah00@example.com
-
-### 📱 **Social Media**
-
-- **LinkedIn**: [Rudra Sah](https://linkedin.com/in/rudra-sah)
-- **Twitter**: [@rudra_sah00](https://twitter.com/rudra_sah00)
-
----
-
-<div align="center">
-
-### 🌟 Star this repository if it helped you!
-
-**Made with ❤️ for the Andhra Pradesh Government Hackathon**
 
 [⬆ Back to Top](#-ai-powered-security--analytics-backend)
 
