@@ -1,0 +1,12 @@
+{
+  "users": [
+    {
+      "id": "1",
+      "name": "Admin User",
+      "username": "admin",
+      "password": "admin",
+      "role": "admin",
+      "avatar": "/profile.jpg"
+    }
+  ]
+}
