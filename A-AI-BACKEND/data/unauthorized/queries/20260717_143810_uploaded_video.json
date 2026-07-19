@@ -1,0 +1,9 @@
+{
+    "query": "How many Objects are there in video",
+    "response": "Based on the detection summary, there are 5 people detected. No other objects such as vehicles or gunny bags are detected. Therefore, the total number of objects detected is 5.",
+    "camera_id": "uploaded_video",
+    "camera_name": "Uploaded Video",
+    "timestamp": "2026-07-17T14:38:11.125399",
+    "model": "llama-3.3-70b-versatile",
+    "image": "C:\\Users\\shash\\OneDrive\\Desktop\\A-AI-BACKEND\\data\\unauthorized\\queries\\20260717_143810_uploaded_video.jpg"
+}

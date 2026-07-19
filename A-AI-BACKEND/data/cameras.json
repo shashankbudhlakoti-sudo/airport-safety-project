@@ -1,0 +1,70 @@
+{
+    "5f66baed-2889-481b-b801-86339034b3fa": {
+        "id": "5f66baed-2889-481b-b801-86339034b3fa",
+        "name": "Bosch_Camera_01",
+        "rtsp_url": "rtsp://service:Camera-2026@192.168.1.10/rtsp_tunnel?inst=2",
+        "created_at": "2025-05-09T19:53:42.910959",
+        "updated_at": "2026-07-17T18:16:16.113620",
+        "filters": [
+            {
+                "filter_id": "attendance-ofpx",
+                "filter_name": "Attendance",
+                "enabled": true
+            },
+            {
+                "filter_id": "ollamavision-cn13",
+                "filter_name": "OllamaVision",
+                "enabled": true
+            }
+        ],
+        "is_active": false,
+        "stream_status": true,
+        "validation_result": {
+            "is_valid": true,
+            "frames_read": 5,
+            "validation_time": 1.278050422668457
+        }
+    },
+    "4201124c-26d3-4738-b172-1111ca686cbb": {
+        "id": "4201124c-26d3-4738-b172-1111ca686cbb",
+        "name": "Bosch_Camera_02",
+        "rtsp_url": "rtsp://service:Adani%2301@192.168.0.2/rtsp_tunnel?inst=2",
+        "created_at": "2026-07-16T16:35:08.647338",
+        "updated_at": "2026-07-17T18:17:50.908802",
+        "filters": [
+            {
+                "filter_id": "attendance-k3iq",
+                "filter_name": "Attendance",
+                "enabled": true
+            }
+        ],
+        "is_active": false,
+        "stream_status": true,
+        "validation_result": {
+            "is_valid": true,
+            "frames_read": 5,
+            "validation_time": 1.5853586196899414
+        }
+    },
+    "f165ba50-6f9b-4bbd-8c1d-e45d537948d2": {
+        "id": "f165ba50-6f9b-4bbd-8c1d-e45d537948d2",
+        "name": "Bosch_Camera_03",
+        "rtsp_url": "rtsp://service:Adani%2301@192.168.0.3/rtsp_tunnel?inst=2",
+        "created_at": "2026-07-16T16:35:24.641061",
+        "updated_at": "2026-07-17T18:19:25.710398",
+        "filters": [
+            {
+                "filter_id": "attendance-kfxa",
+                "filter_name": "Attendance",
+                "enabled": true
+            }
+        ],
+        "is_active": false,
+        "stream_status": true,
+        "validation_result": {
+            "is_valid": true,
+            "frames_read": 5,
+            "validation_time": 1.894958257675171
+        }
+    }
+}

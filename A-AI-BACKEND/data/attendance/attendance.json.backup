@@ -1,0 +1,46 @@
+{
+    "2025-04-27": {},
+    "2026-07-15": {
+        "c82495c7-c0d0-4bb1-8756-e0870a63059d": {
+            "username": "shashank",
+            "entry_time": "23:xx:xx",
+            "exit_time": null,
+            "presence_checks": [],
+            "present": false
+        }
+    },
+    "2026-07-16": {
+        "c82495c7-c0d0-4bb1-8756-e0870a63059d": {
+            "username": "shashank",
+            "entry_time": "00:58:36",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "00:58:43",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5644401907920837
+                },
+                {
+                    "time": "03:00:03",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5684394240379333
+                },
+                {
+                    "time": "13:15:58",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5447761416435242
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.5714311599731445
+        },
+        "17d82827-31de-4944-9f21-b67da0f1b921": {
+            "username": "kartikeya_maulekhi",
+            "entry_time": null,
+            "exit_time": null,
+            "presence_checks": [],
+            "present": false
+        }
+    }
+}

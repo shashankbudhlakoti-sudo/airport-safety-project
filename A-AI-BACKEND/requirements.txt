@@ -1,0 +1,54 @@
+# Core frameworks
+fastapi>=0.95.0
+uvicorn>=0.21.1
+python-multipart>=0.0.6
+pydantic>=1.10.7
+pydantic-settings>=0.1.0  # Added for settings management
+
+# Video processing
+av>=10.0.0
+opencv-python>=4.7.0
+numpy>=1.24.2
+ffmpeg-python>=0.2.0
+
+# WebRTC and streaming
+aiortc>=1.5.0
+aiohttp>=3.8.4
+websockets>=10.0 # Added for FastAPI WebSocket support
+
+# Async utilities
+asyncio>=3.4.3
+
+# Data handling
+python-jose>=3.3.0
+passlib>=1.7.4
+PyYAML>=6.0
+
+# AI and ML dependencies
+# NOTE: install torch/torchvision SEPARATELY and FIRST with the CUDA index
+# URL before running `pip install -r requirements.txt`, otherwise pip may
+# resolve a CPU-only build:
+#   pip install torch torchvision --index-url https://download.pytorch.org/whl/cu121
+torch>=2.0.0
+torchvision>=0.15.0
+tensorflow>=2.12.0
+matplotlib>=3.7.1
+scikit-learn>=1.2.2
+pillow>=9.5.0
+
+# Face recognition (REQUIRED - attendance_processor.py imports these directly;
+# was missing from the original requirements.txt)
+insightface>=0.7.3
+onnxruntime-gpu>=1.15.0   # GPU build - do NOT install plain "onnxruntime" alongside/instead of this
+
+# Tracking dependencies
+ultralytics>=8.0.0  # YOLO for object detection
+supervision>=0.6.0  # Tracking utilities
+deepdiff>=6.3.0     # Compare detection results
+
+# Metrics and evaluation
+pycocotools>=2.0.6  # COCO evaluation metrics
+
+# Development tools
+pytest>=7.3.1
+jupyter>=1.0.0

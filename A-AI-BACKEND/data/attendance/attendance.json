@@ -1,0 +1,177 @@
+{
+    "2025-04-27": {},
+    "2026-07-15": {
+        "c82495c7-c0d0-4bb1-8756-e0870a63059d": {
+            "username": "shashank",
+            "entry_time": "23:xx:xx",
+            "exit_time": null,
+            "presence_checks": [],
+            "present": false
+        }
+    },
+    "2026-07-16": {
+        "c82495c7-c0d0-4bb1-8756-e0870a63059d": {
+            "username": "shashank",
+            "entry_time": "14:11:37",
+            "exit_time": "22:03:26",
+            "presence_checks": [
+                {
+                    "time": "14:11:39",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.55011385679245
+                },
+                {
+                    "time": "16:05:26",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.4852749705314636
+                },
+                {
+                    "time": "17:06:13",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.4845324456691742
+                },
+                {
+                    "time": "18:19:38",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5465487241744995
+                }
+            ],
+            "present": true,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.5364592671394348,
+            "exit_detection_method": "InsightFace",
+            "exit_similarity": 0.6988644599914551
+        },
+        "17d82827-31de-4944-9f21-b67da0f1b921": {
+            "username": "kartikeya_maulekhi",
+            "entry_time": "17:24:23",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "18:12:53",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.6246337294578552
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.46347710490226746
+        },
+        "be41284e-315b-49e0-9778-e69082bd593c": {
+            "username": "kartikeya_maulekhi",
+            "entry_time": null,
+            "exit_time": null,
+            "presence_checks": [],
+            "present": false
+        }
+    },
+    "2026-07-17": {
+        "c82495c7-c0d0-4bb1-8756-e0870a63059d": {
+            "username": "shashank",
+            "entry_time": "11:43:10",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "11:43:17",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.38704171776771545
+                },
+                {
+                    "time": "12:56:38",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5591168999671936
+                },
+                {
+                    "time": "14:31:28",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5904449224472046
+                },
+                {
+                    "time": "15:39:03",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.37505480647087097
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.6488765478134155
+        },
+        "0a4f66c0-63ee-42f0-9871-dfb9b49b7898": {
+            "username": "adityasingh",
+            "entry_time": null,
+            "exit_time": null,
+            "presence_checks": [],
+            "present": false
+        },
+        "be41284e-315b-49e0-9778-e69082bd593c": {
+            "username": "kartikeya_maulekhi",
+            "entry_time": "13:09:24",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "15:53:22",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.40338897705078125
+                },
+                {
+                    "time": "17:18:55",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.21342600882053375
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.27852556109428406
+        },
+        "0839a48d-e38d-4ebf-9f87-390ef053a702": {
+            "username": "adityasingh",
+            "entry_time": "12:56:39",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "12:56:39",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.2667689919471741
+                },
+                {
+                    "time": "14:36:51",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.5071563720703125
+                },
+                {
+                    "time": "15:47:11",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.3047952950000763
+                },
+                {
+                    "time": "16:57:03",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.24180001020431519
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.27443093061447144
+        },
+        "427c7b47-1709-4131-977a-d63b7a2b286a": {
+            "username": "shashankbudhlakoti",
+            "entry_time": "15:51:37",
+            "exit_time": null,
+            "presence_checks": [
+                {
+                    "time": "15:51:37",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.37040311098098755
+                },
+                {
+                    "time": "16:57:02",
+                    "detection_method": "InsightFace",
+                    "similarity": 0.4683862030506134
+                }
+            ],
+            "present": false,
+            "entry_detection_method": "InsightFace",
+            "entry_similarity": 0.5477086901664734
+        }
+    }
+}

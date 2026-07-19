@@ -1,0 +1,9 @@
+{
+    "query": "How many people in this Video",
+    "response": "People Detected : 23",
+    "camera_id": "uploaded_video",
+    "camera_name": "Uploaded Video",
+    "timestamp": "2026-07-17T02:19:36.014067",
+    "model": "llama-3.3-70b-versatile",
+    "image": "C:\\Users\\shash\\OneDrive\\Desktop\\A-AI-BACKEND\\data\\unauthorized\\queries\\20260717_021935_uploaded_video.jpg"
+}

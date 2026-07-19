@@ -1,0 +1,89 @@
+{
+    "8d03d96a-b8d9-4e0f-9992-1cd0c16599d4": {
+        "id": "8d03d96a-b8d9-4e0f-9992-1cd0c16599d4",
+        "name": "Admin Attendence ",
+        "event": "attendance",
+        "condition": {
+            "type": "attendance",
+            "data": {
+                "role": "admin",
+                "entryTimeStart": "08:00",
+                "entryTimeEnd": "20:00",
+                "exitTime": "20:00",
+                "intervalCheck": true
+            }
+        },
+        "enabled": true,
+        "cameraId": "5f66baed-2889-481b-b801-86339034b3fa",
+        "cameraName": "Bosch_Camera_01",
+        "created_at": "2026-07-15T17:40:06.581490",
+        "updated_at": null,
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+        ]
+    },
+    "b18d64c3-e27f-4549-b9ea-531d6df44ba0": {
+        "id": "b18d64c3-e27f-4549-b9ea-531d6df44ba0",
+        "name": "Admin Attendance - Bosch_Camera_02",
+        "event": "attendance",
+        "condition": {
+            "type": "attendance",
+            "data": {
+                "role": "admin",
+                "entryTimeStart": "08:00",
+                "entryTimeEnd": "20:00",
+                "exitTime": "20:00",
+                "intervalCheck": true
+            }
+        },
+        "enabled": true,
+        "cameraId": "4201124c-26d3-4738-b172-1111ca686cbb",
+        "cameraName": "Bosch_Camera_02",
+        "created_at": "2026-07-16T17:38:10.817264",
+        "updated_at": null,
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+        ]
+    },
+    "3ef89d1e-92c5-4ebc-a73b-d6850ca68be1": {
+        "id": "3ef89d1e-92c5-4ebc-a73b-d6850ca68be1",
+        "name": "Admin Attendance - Bosch_Camera_03",
+        "event": "attendance",
+        "condition": {
+            "type": "attendance",
+            "data": {
+                "role": "admin",
+                "entryTimeStart": "08:00",
+                "entryTimeEnd": "20:00",
+                "exitTime": "20:00",
+                "intervalCheck": true
+            }
+        },
+        "enabled": true,
+        "cameraId": "f165ba50-6f9b-4bbd-8c1d-e45d537948d2",
+        "cameraName": "Bosch_Camera_03",
+        "created_at": "2026-07-16T17:38:12.859400",
+        "updated_at": null,
+        "days": [
+            "monday",
+            "tuesday",
+            "wednesday",
+            "thursday",
+            "friday",
+            "saturday",
+            "sunday"
+        ]
+    }
+}
