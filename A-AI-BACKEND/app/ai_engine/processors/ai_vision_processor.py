@@ -32,7 +32,7 @@ class OllamaVisionProcessor(BaseProcessor):
 
         self.model = "llama-3.3-70b-versatile"
 
-        self.api_key = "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"
+        self.api_key = ""
 
         self.client = Groq(
             api_key=self.api_key
