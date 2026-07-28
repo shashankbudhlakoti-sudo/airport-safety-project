@@ -36,7 +36,7 @@
 
 ## 🎯 Project Overview
 
-This AI-powered backend system was developed for the **Andhra Pradesh Government Hackathon** to address critical security and monitoring challenges. The system combines cutting-edge computer vision, machine learning, and real-time analytics to provide intelligent surveillance, object detection, and automated monitoring capabilities.
+This AI-powered backend system was developed for the **Chaudhary Charan Singh Airport** to address critical security and monitoring challenges. The system combines cutting-edge computer vision, machine learning, and real-time analytics to provide intelligent surveillance, object detection, and automated monitoring capabilities.
 
 ### 🌟 Core Objectives
 
